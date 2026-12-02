@@ -17,6 +17,7 @@ This repository contains my solutions to LeetCode problems.
 | [0904-fruit-into-baskets](https://github.com/shubhanshu-18/LeetCode/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/shubhanshu-18/LeetCode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/shubhanshu-18/LeetCode/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
+| [1202-smallest-string-with-swaps](https://github.com/shubhanshu-18/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/shubhanshu-18/LeetCode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/shubhanshu-18/LeetCode/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 ## String
@@ -28,6 +29,7 @@ This repository contains my solutions to LeetCode problems.
 | [0424-longest-repeating-character-replacement](https://github.com/shubhanshu-18/LeetCode/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/shubhanshu-18/LeetCode/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0567-permutation-in-string](https://github.com/shubhanshu-18/LeetCode/tree/main/0567-permutation-in-string/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/shubhanshu-18/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/shubhanshu-18/LeetCode/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/shubhanshu-18/LeetCode/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 ## Sliding Window
@@ -61,6 +63,7 @@ This repository contains my solutions to LeetCode problems.
 | [0930-binary-subarrays-with-sum](https://github.com/shubhanshu-18/LeetCode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/shubhanshu-18/LeetCode/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1004-max-consecutive-ones-iii](https://github.com/shubhanshu-18/LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/shubhanshu-18/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/shubhanshu-18/LeetCode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/shubhanshu-18/LeetCode/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 ## Binary Search
@@ -123,4 +126,20 @@ This repository contains my solutions to LeetCode problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/shubhanshu-18/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/shubhanshu-18/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/shubhanshu-18/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/shubhanshu-18/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/shubhanshu-18/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 <!---LeetCode Topics End-->

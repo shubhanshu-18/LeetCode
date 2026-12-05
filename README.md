@@ -32,6 +32,7 @@ This repository contains my solutions to LeetCode problems.
 | [1202-smallest-string-with-swaps](https://github.com/shubhanshu-18/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/shubhanshu-18/LeetCode/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/shubhanshu-18/LeetCode/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shubhanshu-18/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -122,6 +123,7 @@ This repository contains my solutions to LeetCode problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/shubhanshu-18/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shubhanshu-18/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -142,4 +144,8 @@ This repository contains my solutions to LeetCode problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/shubhanshu-18/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shubhanshu-18/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 <!---LeetCode Topics End-->

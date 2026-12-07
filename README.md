@@ -8,6 +8,7 @@ This repository contains my solutions to LeetCode problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shubhanshu-18/LeetCode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0012-integer-to-roman](https://github.com/shubhanshu-18/LeetCode/tree/main/0012-integer-to-roman/) | Medium |
 | [0076-minimum-window-substring](https://github.com/shubhanshu-18/LeetCode/tree/main/0076-minimum-window-substring/) | Hard |
 | [0219-contains-duplicate-ii](https://github.com/shubhanshu-18/LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/shubhanshu-18/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
@@ -24,6 +25,7 @@ This repository contains my solutions to LeetCode problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shubhanshu-18/LeetCode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0012-integer-to-roman](https://github.com/shubhanshu-18/LeetCode/tree/main/0012-integer-to-roman/) | Medium |
 | [0076-minimum-window-substring](https://github.com/shubhanshu-18/LeetCode/tree/main/0076-minimum-window-substring/) | Hard |
 | [0387-first-unique-character-in-a-string](https://github.com/shubhanshu-18/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/shubhanshu-18/LeetCode/tree/main/0424-longest-repeating-character-replacement/) | Medium |
@@ -85,6 +87,7 @@ This repository contains my solutions to LeetCode problems.
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0012-integer-to-roman](https://github.com/shubhanshu-18/LeetCode/tree/main/0012-integer-to-roman/) | Medium |
 | [0189-rotate-array](https://github.com/shubhanshu-18/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/shubhanshu-18/LeetCode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [3871-count-commas-in-range-ii](https://github.com/shubhanshu-18/LeetCode/tree/main/3871-count-commas-in-range-ii/) | Medium |

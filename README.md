@@ -38,6 +38,7 @@ This repository contains my solutions to LeetCode problems.
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/shubhanshu-18/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shubhanshu-18/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shubhanshu-18/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3894-traffic-signal-color](https://github.com/shubhanshu-18/LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -97,6 +98,7 @@ This repository contains my solutions to LeetCode problems.
 | [0319-bulb-switcher](https://github.com/shubhanshu-18/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/shubhanshu-18/LeetCode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [3871-count-commas-in-range-ii](https://github.com/shubhanshu-18/LeetCode/tree/main/3871-count-commas-in-range-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/shubhanshu-18/LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -167,6 +169,7 @@ This repository contains my solutions to LeetCode problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shubhanshu-18/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3894-traffic-signal-color](https://github.com/shubhanshu-18/LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |

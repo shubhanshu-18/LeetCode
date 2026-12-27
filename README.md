@@ -93,6 +93,7 @@ This repository contains my solutions to LeetCode problems.
 | ------- | ------- |
 | [0012-integer-to-roman](https://github.com/shubhanshu-18/LeetCode/tree/main/0012-integer-to-roman/) | Medium |
 | [0189-rotate-array](https://github.com/shubhanshu-18/LeetCode/tree/main/0189-rotate-array/) | Medium |
+| [0319-bulb-switcher](https://github.com/shubhanshu-18/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/shubhanshu-18/LeetCode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [3871-count-commas-in-range-ii](https://github.com/shubhanshu-18/LeetCode/tree/main/3871-count-commas-in-range-ii/) | Medium |
 ## Two Pointers
@@ -193,4 +194,8 @@ This repository contains my solutions to LeetCode problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0191-number-of-1-bits](https://github.com/shubhanshu-18/LeetCode/tree/main/0191-number-of-1-bits/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/shubhanshu-18/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->

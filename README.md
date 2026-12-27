@@ -92,6 +92,7 @@ This repository contains my solutions to LeetCode problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0012-integer-to-roman](https://github.com/shubhanshu-18/LeetCode/tree/main/0012-integer-to-roman/) | Medium |
+| [0089-gray-code](https://github.com/shubhanshu-18/LeetCode/tree/main/0089-gray-code/) | Medium |
 | [0189-rotate-array](https://github.com/shubhanshu-18/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [0319-bulb-switcher](https://github.com/shubhanshu-18/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/shubhanshu-18/LeetCode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
@@ -119,6 +120,7 @@ This repository contains my solutions to LeetCode problems.
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0089-gray-code](https://github.com/shubhanshu-18/LeetCode/tree/main/0089-gray-code/) | Medium |
 | [0191-number-of-1-bits](https://github.com/shubhanshu-18/LeetCode/tree/main/0191-number-of-1-bits/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/shubhanshu-18/LeetCode/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0338-counting-bits](https://github.com/shubhanshu-18/LeetCode/tree/main/0338-counting-bits/) | Easy |
@@ -198,4 +200,8 @@ This repository contains my solutions to LeetCode problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/shubhanshu-18/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0089-gray-code](https://github.com/shubhanshu-18/LeetCode/tree/main/0089-gray-code/) | Medium |
 <!---LeetCode Topics End-->

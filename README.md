@@ -106,6 +106,7 @@ This repository contains my solutions to LeetCode problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/shubhanshu-18/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
+| [0338-counting-bits](https://github.com/shubhanshu-18/LeetCode/tree/main/0338-counting-bits/) | Easy |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/shubhanshu-18/LeetCode/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/shubhanshu-18/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 ## Counting
@@ -119,6 +120,7 @@ This repository contains my solutions to LeetCode problems.
 | ------- | ------- |
 | [0191-number-of-1-bits](https://github.com/shubhanshu-18/LeetCode/tree/main/0191-number-of-1-bits/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/shubhanshu-18/LeetCode/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0338-counting-bits](https://github.com/shubhanshu-18/LeetCode/tree/main/0338-counting-bits/) | Easy |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
 | ------- | ------- |

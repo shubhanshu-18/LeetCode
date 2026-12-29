@@ -104,6 +104,7 @@ This repository contains my solutions to LeetCode problems.
 | ------- | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/shubhanshu-18/LeetCode/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0042-trapping-rain-water](https://github.com/shubhanshu-18/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
+| [0061-rotate-list](https://github.com/shubhanshu-18/LeetCode/tree/main/0061-rotate-list/) | Medium |
 | [0189-rotate-array](https://github.com/shubhanshu-18/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/shubhanshu-18/LeetCode/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0567-permutation-in-string](https://github.com/shubhanshu-18/LeetCode/tree/main/0567-permutation-in-string/) | Medium |
@@ -213,6 +214,7 @@ This repository contains my solutions to LeetCode problems.
 | ------- | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/shubhanshu-18/LeetCode/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/shubhanshu-18/LeetCode/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0061-rotate-list](https://github.com/shubhanshu-18/LeetCode/tree/main/0061-rotate-list/) | Medium |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/shubhanshu-18/LeetCode/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0092-reverse-linked-list-ii](https://github.com/shubhanshu-18/LeetCode/tree/main/0092-reverse-linked-list-ii/) | Medium |
 ## Recursion

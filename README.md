@@ -111,6 +111,7 @@ This repository contains my solutions to LeetCode problems.
 | [0189-rotate-array](https://github.com/shubhanshu-18/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/shubhanshu-18/LeetCode/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0567-permutation-in-string](https://github.com/shubhanshu-18/LeetCode/tree/main/0567-permutation-in-string/) | Medium |
+| [0876-middle-of-the-linked-list](https://github.com/shubhanshu-18/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -224,6 +225,7 @@ This repository contains my solutions to LeetCode problems.
 | [0083-remove-duplicates-from-sorted-list](https://github.com/shubhanshu-18/LeetCode/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0092-reverse-linked-list-ii](https://github.com/shubhanshu-18/LeetCode/tree/main/0092-reverse-linked-list-ii/) | Medium |
 | [0328-odd-even-linked-list](https://github.com/shubhanshu-18/LeetCode/tree/master/0328-odd-even-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/shubhanshu-18/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/shubhanshu-18/LeetCode/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
 ## Recursion
 |  |

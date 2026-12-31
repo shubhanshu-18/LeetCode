@@ -223,6 +223,7 @@ This repository contains my solutions to LeetCode problems.
 | [0061-rotate-list](https://github.com/shubhanshu-18/LeetCode/tree/main/0061-rotate-list/) | Medium |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/shubhanshu-18/LeetCode/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0092-reverse-linked-list-ii](https://github.com/shubhanshu-18/LeetCode/tree/main/0092-reverse-linked-list-ii/) | Medium |
+| [0328-odd-even-linked-list](https://github.com/shubhanshu-18/LeetCode/tree/master/0328-odd-even-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/shubhanshu-18/LeetCode/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
 ## Recursion
 |  |

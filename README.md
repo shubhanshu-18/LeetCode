@@ -11,6 +11,7 @@ This repository contains my solutions to LeetCode problems.
 | [0012-integer-to-roman](https://github.com/shubhanshu-18/LeetCode/tree/main/0012-integer-to-roman/) | Medium |
 | [0076-minimum-window-substring](https://github.com/shubhanshu-18/LeetCode/tree/main/0076-minimum-window-substring/) | Hard |
 | [0142-linked-list-cycle-ii](https://github.com/shubhanshu-18/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0169-majority-element](https://github.com/shubhanshu-18/LeetCode/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/shubhanshu-18/LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/shubhanshu-18/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/shubhanshu-18/LeetCode/tree/main/0424-longest-repeating-character-replacement/) | Medium |
@@ -65,6 +66,7 @@ This repository contains my solutions to LeetCode problems.
 | ------- |
 | [0042-trapping-rain-water](https://github.com/shubhanshu-18/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0074-search-a-2d-matrix](https://github.com/shubhanshu-18/LeetCode/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [0169-majority-element](https://github.com/shubhanshu-18/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/shubhanshu-18/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/shubhanshu-18/LeetCode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/shubhanshu-18/LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
@@ -126,6 +128,7 @@ This repository contains my solutions to LeetCode problems.
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/shubhanshu-18/LeetCode/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/shubhanshu-18/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0992-subarrays-with-k-different-integers](https://github.com/shubhanshu-18/LeetCode/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [2053-kth-distinct-string-in-an-array](https://github.com/shubhanshu-18/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -178,6 +181,7 @@ This repository contains my solutions to LeetCode problems.
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/shubhanshu-18/LeetCode/tree/master/0169-majority-element) |
 | [1202-smallest-string-with-swaps](https://github.com/shubhanshu-18/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shubhanshu-18/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Simulation
@@ -213,6 +217,7 @@ This repository contains my solutions to LeetCode problems.
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/shubhanshu-18/LeetCode/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/shubhanshu-18/LeetCode/tree/main/0191-number-of-1-bits/) | Easy |
 ## Brainteaser
 |  |
@@ -242,4 +247,8 @@ This repository contains my solutions to LeetCode problems.
 | [0021-merge-two-sorted-lists](https://github.com/shubhanshu-18/LeetCode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/shubhanshu-18/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/shubhanshu-18/LeetCode/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shubhanshu-18/LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->

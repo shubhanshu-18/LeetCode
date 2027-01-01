@@ -66,6 +66,7 @@ This repository contains my solutions to LeetCode problems.
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/shubhanshu-18/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
+| [0053-maximum-subarray](https://github.com/shubhanshu-18/LeetCode/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/shubhanshu-18/LeetCode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0169-majority-element](https://github.com/shubhanshu-18/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/shubhanshu-18/LeetCode/tree/main/0189-rotate-array/) | Medium |
@@ -124,6 +125,7 @@ This repository contains my solutions to LeetCode problems.
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/shubhanshu-18/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
+| [0053-maximum-subarray](https://github.com/shubhanshu-18/LeetCode/tree/master/0053-maximum-subarray) |
 | [0338-counting-bits](https://github.com/shubhanshu-18/LeetCode/tree/main/0338-counting-bits/) | Easy |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/shubhanshu-18/LeetCode/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/shubhanshu-18/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
@@ -220,6 +222,7 @@ This repository contains my solutions to LeetCode problems.
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/shubhanshu-18/LeetCode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/shubhanshu-18/LeetCode/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/shubhanshu-18/LeetCode/tree/main/0191-number-of-1-bits/) | Easy |
 ## Brainteaser

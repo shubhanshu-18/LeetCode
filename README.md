@@ -91,6 +91,7 @@ This repository contains my solutions to LeetCode problems.
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/shubhanshu-18/LeetCode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/shubhanshu-18/LeetCode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0278-first-bad-version](https://github.com/shubhanshu-18/LeetCode/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/shubhanshu-18/LeetCode/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/shubhanshu-18/LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 ## Prefix Sum
@@ -265,4 +266,8 @@ This repository contains my solutions to LeetCode problems.
 | ------- |
 | [0169-majority-element](https://github.com/shubhanshu-18/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/shubhanshu-18/LeetCode/tree/master/0229-majority-element-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shubhanshu-18/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->

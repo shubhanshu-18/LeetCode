@@ -66,6 +66,7 @@ This repository contains my solutions to LeetCode problems.
 ## Array
 |  |
 | ------- |
+| [0018-4sum](https://github.com/shubhanshu-18/LeetCode/tree/master/0018-4sum) |
 | [0042-trapping-rain-water](https://github.com/shubhanshu-18/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/shubhanshu-18/LeetCode/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/shubhanshu-18/LeetCode/tree/main/0074-search-a-2d-matrix/) | Medium |
@@ -114,6 +115,7 @@ This repository contains my solutions to LeetCode problems.
 ## Two Pointers
 |  |
 | ------- |
+| [0018-4sum](https://github.com/shubhanshu-18/LeetCode/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/shubhanshu-18/LeetCode/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0042-trapping-rain-water](https://github.com/shubhanshu-18/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0061-rotate-list](https://github.com/shubhanshu-18/LeetCode/tree/main/0061-rotate-list/) | Medium |
@@ -192,6 +194,7 @@ This repository contains my solutions to LeetCode problems.
 ## Sorting
 |  |
 | ------- |
+| [0018-4sum](https://github.com/shubhanshu-18/LeetCode/tree/master/0018-4sum) |
 | [0169-majority-element](https://github.com/shubhanshu-18/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/shubhanshu-18/LeetCode/tree/master/0229-majority-element-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/shubhanshu-18/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |

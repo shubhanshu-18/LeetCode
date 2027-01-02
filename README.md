@@ -71,6 +71,7 @@ This repository contains my solutions to LeetCode problems.
 | [0042-trapping-rain-water](https://github.com/shubhanshu-18/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/shubhanshu-18/LeetCode/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/shubhanshu-18/LeetCode/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [0075-sort-colors](https://github.com/shubhanshu-18/LeetCode/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/shubhanshu-18/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/shubhanshu-18/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/shubhanshu-18/LeetCode/tree/main/0189-rotate-array/) | Medium |
@@ -121,6 +122,7 @@ This repository contains my solutions to LeetCode problems.
 | [0031-next-permutation](https://github.com/shubhanshu-18/LeetCode/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/shubhanshu-18/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0061-rotate-list](https://github.com/shubhanshu-18/LeetCode/tree/main/0061-rotate-list/) | Medium |
+| [0075-sort-colors](https://github.com/shubhanshu-18/LeetCode/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/shubhanshu-18/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/shubhanshu-18/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0189-rotate-array](https://github.com/shubhanshu-18/LeetCode/tree/main/0189-rotate-array/) | Medium |
@@ -197,6 +199,7 @@ This repository contains my solutions to LeetCode problems.
 |  |
 | ------- |
 | [0018-4sum](https://github.com/shubhanshu-18/LeetCode/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/shubhanshu-18/LeetCode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/shubhanshu-18/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/shubhanshu-18/LeetCode/tree/master/0229-majority-element-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/shubhanshu-18/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -275,4 +278,12 @@ This repository contains my solutions to LeetCode problems.
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/shubhanshu-18/LeetCode/tree/master/0278-first-bad-version) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/shubhanshu-18/LeetCode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/shubhanshu-18/LeetCode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
